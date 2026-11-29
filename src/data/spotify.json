@@ -1,5 +1,26 @@
 [
   {
+    "title": "Homecoming",
+    "artist": "Kanye West, Chris Martin",
+    "url": "https://open.spotify.com/track/4iz9lGMjU1lXS51oPmUmTe",
+    "albumArt": "https://i.scdn.co/image/ab67616d0000b27326f7f19c7f0381e56156c94a",
+    "playedAt": "2026-11-28T16:42:34.387Z"
+  },
+  {
+    "title": "Flashing Lights",
+    "artist": "Kanye West, Dwele",
+    "url": "https://open.spotify.com/track/5TRPicyLGbAF2LGBFbHGvO",
+    "albumArt": "https://i.scdn.co/image/ab67616d0000b27326f7f19c7f0381e56156c94a",
+    "playedAt": "2026-11-28T16:39:10.410Z"
+  },
+  {
+    "title": "Lost In The World",
+    "artist": "Kanye West, Bon Iver",
+    "url": "https://open.spotify.com/track/2Im64pIz6m0EJKdUe6eZ8r",
+    "albumArt": "https://i.scdn.co/image/ab67616d0000b273d9194aa18fa4c9362b47464f",
+    "playedAt": "2026-11-28T16:27:16.647Z"
+  },
+  {
     "title": "Electric Love",
     "artist": "BØRNS",
     "url": "https://open.spotify.com/track/2GiJYvgVaD2HtM8GqD9EgQ",
@@ -47,12 +68,5 @@
     "url": "https://open.spotify.com/track/5aqUqSq0SqGBAqEn27PEzc",
     "albumArt": "https://i.scdn.co/image/ab67616d0000b273cad190f1a73c024e5a40dddd",
     "playedAt": "2026-11-23T05:14:28.310Z"
-  },
-  {
-    "title": "White Noise 3 Hour Long",
-    "artist": "White Noise Therapy",
-    "url": "https://open.spotify.com/track/04boE4u1AupbrGlI62WvoO",
-    "albumArt": "https://i.scdn.co/image/ab67616d0000b27312166260750943ad9dcdd563",
-    "playedAt": "2026-11-22T10:36:46.384Z"
   }
 ]
