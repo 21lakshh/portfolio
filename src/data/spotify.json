@@ -1,5 +1,12 @@
 [
   {
+    "title": "Paro",
+    "artist": "Aditya Rikhari, UNPLG'd",
+    "url": "https://open.spotify.com/track/6nRGPf5tpeJtKpXZO5cgIT",
+    "albumArt": "https://i.scdn.co/image/ab67616d0000b2735fe9856a449aab589c06b6c8",
+    "playedAt": "2026-12-06T19:53:05.694Z"
+  },
+  {
     "title": "Phir Se (From \"Dhurandhar The Revenge\")",
     "artist": "Shashwat Sachdev, Arijit Singh, Irshad Kamil",
     "url": "https://open.spotify.com/track/1i6Uk2tHzDbWgxhlEayzYb",
@@ -61,12 +68,5 @@
     "url": "https://open.spotify.com/track/2wthG5BIYGo3UXPplvXscX",
     "albumArt": "https://i.scdn.co/image/ab67616d0000b2731dfd363fdc5586381ef89ac5",
     "playedAt": "2026-12-06T04:39:24.325Z"
-  },
-  {
-    "title": "Duniyaa (From \"Luka Chuppi\")",
-    "artist": "Akhil, Dhvani Bhanushali, Kunaal Vermaa, Abhijit Vaghani",
-    "url": "https://open.spotify.com/track/2tjWCe2W7sgvS3C8NHcdtI",
-    "albumArt": "https://i.scdn.co/image/ab67616d0000b2738ca732a4f21dba8da95dd890",
-    "playedAt": "2026-12-06T04:28:01.379Z"
   }
 ]
