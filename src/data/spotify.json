@@ -1,5 +1,12 @@
 [
   {
+    "title": "Flashing Lights",
+    "artist": "Kanye West, Dwele",
+    "url": "https://open.spotify.com/track/5TRPicyLGbAF2LGBFbHGvO",
+    "albumArt": "https://i.scdn.co/image/ab67616d0000b27326f7f19c7f0381e56156c94a",
+    "playedAt": "2026-12-21T04:53:39.836Z"
+  },
+  {
     "title": "Nights",
     "artist": "Frank Ocean",
     "url": "https://open.spotify.com/track/7eqoqGkKwgOaWNNHx90uEZ",
@@ -61,12 +68,5 @@
     "url": "https://open.spotify.com/track/62kyw2ux2p0CZ7pKWtM6QO",
     "albumArt": "https://i.scdn.co/image/ab67616d0000b273c32737e2c7f606beecbf1bae",
     "playedAt": "2026-12-18T13:16:58.181Z"
-  },
-  {
-    "title": "Taarifein",
-    "artist": "Darshan Raval",
-    "url": "https://open.spotify.com/track/6iqEHUlAqfwEhLitzM0Z3O",
-    "albumArt": "https://i.scdn.co/image/ab67616d0000b273cacdf1ed28831ecbd1fc7e8b",
-    "playedAt": "2026-12-18T07:13:45.894Z"
   }
 ]
